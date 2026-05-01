@@ -1,0 +1,54 @@
+# Node dependencies
+node_modules/
+package-lock.json
+
+# Frontend build
+dist/
+build/
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Java/Maven
+target/
+.classpath
+.project
+.settings/
+*.class
+*.jar
+*.war
+*.ear
+.DS_Store
+.idea/
+*.iml
+
+# IDE
+.vscode/
+.VSCode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+firebase-service-account-key.json
+
+# Logs
+*.log
+npm-debug.log*
